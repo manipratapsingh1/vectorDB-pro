@@ -1,0 +1,499 @@
+2026-04-21 13:22:59,339 - __main__ - INFO - Starting VectorDB Server...
+2026-04-21 13:22:59,340 - __main__ - INFO - Initializing database...
+2026-04-21 13:22:59,374 - __main__ - INFO - Database initialized successfully
+2026-04-21 13:22:59,392 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 13:22:59,394 - __main__ - INFO - Server running on http://localhost:8080
+2026-04-21 13:22:59,416 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.116.211.149:8080
+2026-04-21 13:22:59,416 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-21 13:23:26,081 - __main__ - INFO - User created: testuser_1828406568
+2026-04-21 13:23:26,086 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:23:26] "[35m[1mPOST /auth/register HTTP/1.1[0m" 201 -
+2026-04-21 13:23:26,394 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:23:26] "[35m[1mPOST /doc/insert HTTP/1.1[0m" 201 -
+2026-04-21 13:23:26,562 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:23:26] "GET /doc/list HTTP/1.1" 200 -
+2026-04-21 13:23:27,262 - __main__ - INFO - Task completed: a337c2b3-321e-45b4-8a83-9605a63d56ae
+2026-04-21 13:23:27,338 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:23:27] "POST /doc/search HTTP/1.1" 200 -
+2026-04-21 13:23:27,536 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 13:23:27,540 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:23:27] "GET /status HTTP/1.1" 200 -
+2026-04-21 13:24:21,653 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:24:21] "GET / HTTP/1.1" 200 -
+2026-04-21 13:24:26,706 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:24:26] "GET / HTTP/1.1" 200 -
+2026-04-21 13:25:29,927 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 13:25:29,931 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:25:29] "GET /status HTTP/1.1" 200 -
+2026-04-21 13:27:49,071 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 13:27:49,074 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:27:49] "GET /status HTTP/1.1" 200 -
+2026-04-21 13:27:49,463 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:27:49] "GET / HTTP/1.1" 200 -
+2026-04-21 13:27:50,244 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 13:27:50,245 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:27:50] "GET /models HTTP/1.1" 200 -
+2026-04-21 13:29:25,124 - __main__ - INFO - User created: testapi_2006426431
+2026-04-21 13:29:25,125 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:29:25] "[35m[1mPOST /auth/register HTTP/1.1[0m" 201 -
+2026-04-21 13:29:25,221 - __main__ - INFO - User authenticated: testapi_2006426431
+2026-04-21 13:29:25,223 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:29:25] "POST /auth/login HTTP/1.1" 200 -
+2026-04-21 13:29:25,283 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:29:25] "[35m[1mPOST /doc/insert HTTP/1.1[0m" 201 -
+2026-04-21 13:29:25,323 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:29:25] "GET /doc/list HTTP/1.1" 200 -
+2026-04-21 13:29:25,896 - __main__ - INFO - Task completed: 08670a2c-de63-45bc-8535-99bdce801e15
+2026-04-21 13:29:26,542 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:29:26] "POST /doc/search HTTP/1.1" 200 -
+2026-04-21 13:29:26,574 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:29:26] "GET /doc/export HTTP/1.1" 200 -
+2026-04-21 13:29:26,634 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:29:26] "DELETE /doc/delete/88b433e5-7d21-4797-b144-6bbdaec41d38 HTTP/1.1" 200 -
+2026-04-21 13:29:26,801 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:29:26] "[31m[1mGET /doc/list HTTP/1.1[0m" 401 -
+2026-04-21 13:29:27,124 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:29:27] "[31m[1mGET /doc/list HTTP/1.1[0m" 401 -
+2026-04-21 13:29:27,304 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 13:29:27,308 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:29:27] "GET /status HTTP/1.1" 200 -
+2026-04-21 13:31:16,916 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 13:31:16,919 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:31:16] "GET /status HTTP/1.1" 200 -
+2026-04-21 13:31:16,997 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 13:31:16,999 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:31:16] "GET /models HTTP/1.1" 200 -
+2026-04-21 13:33:36,003 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:33:36] "OPTIONS /auth/register HTTP/1.1" 200 -
+2026-04-21 13:33:36,251 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:33:36] "[31m[1mPOST /auth/register HTTP/1.1[0m" 400 -
+2026-04-21 13:33:44,720 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:33:44] "OPTIONS /auth/register HTTP/1.1" 200 -
+2026-04-21 13:33:45,191 - __main__ - INFO - User created: mani
+2026-04-21 13:33:45,193 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:33:45] "[35m[1mPOST /auth/register HTTP/1.1[0m" 201 -
+2026-04-21 13:33:45,292 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:33:45] "OPTIONS /doc/list HTTP/1.1" 200 -
+2026-04-21 13:33:45,530 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:33:45] "GET /doc/list HTTP/1.1" 200 -
+2026-04-21 13:33:45,534 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 13:33:45,535 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 13:33:45,538 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:33:45] "GET /models HTTP/1.1" 200 -
+2026-04-21 13:33:45,544 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:33:45] "GET /status HTTP/1.1" 200 -
+2026-04-21 13:34:09,269 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 13:34:09,272 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:34:09] "GET /models HTTP/1.1" 200 -
+2026-04-21 13:34:14,211 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 13:34:14,215 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:34:14] "GET /status HTTP/1.1" 200 -
+2026-04-21 13:34:19,588 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 13:34:19,589 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:34:19] "GET /models HTTP/1.1" 200 -
+2026-04-21 13:35:22,339 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:35:22] "OPTIONS /doc/ask HTTP/1.1" 200 -
+2026-04-21 13:35:35,398 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:35:35] "POST /doc/ask HTTP/1.1" 200 -
+2026-04-21 13:36:03,596 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:36:03] "OPTIONS /doc/insert HTTP/1.1" 200 -
+2026-04-21 13:36:03,964 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:36:03] "[35m[1mPOST /doc/insert HTTP/1.1[0m" 201 -
+2026-04-21 13:36:04,094 - __main__ - INFO - Task completed: 36874074-f19e-435d-ab59-328125dd7564
+2026-04-21 13:36:04,976 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:36:04] "OPTIONS /doc/list HTTP/1.1" 200 -
+2026-04-21 13:36:05,295 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:36:05] "GET /doc/list HTTP/1.1" 200 -
+2026-04-21 13:36:10,354 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:36:10] "OPTIONS /doc/ask HTTP/1.1" 200 -
+2026-04-21 13:36:14,721 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:36:14] "POST /doc/ask HTTP/1.1" 200 -
+2026-04-21 13:36:36,983 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:36:36] "OPTIONS /doc/delete/132b68bc-9582-432c-9740-8fb5557937a0 HTTP/1.1" 200 -
+2026-04-21 13:36:37,320 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:36:37] "DELETE /doc/delete/132b68bc-9582-432c-9740-8fb5557937a0 HTTP/1.1" 200 -
+2026-04-21 13:36:37,568 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:36:37] "OPTIONS /doc/list HTTP/1.1" 200 -
+2026-04-21 13:36:37,637 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:36:37] "GET /doc/list HTTP/1.1" 200 -
+2026-04-21 13:36:47,662 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:36:47] "OPTIONS /doc/search HTTP/1.1" 200 -
+2026-04-21 13:36:48,047 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:36:48] "POST /doc/search HTTP/1.1" 200 -
+2026-04-21 13:36:58,611 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:36:58] "OPTIONS /doc/search HTTP/1.1" 200 -
+2026-04-21 13:36:59,054 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 13:36:59] "POST /doc/search HTTP/1.1" 200 -
+2026-04-21 19:59:28,470 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 19:59:28,479 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 19:59:28] "GET /status HTTP/1.1" 200 -
+2026-04-21 19:59:30,525 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 19:59:30,529 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 19:59:30] "GET /status HTTP/1.1" 200 -
+2026-04-21 19:59:32,599 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 19:59:32,603 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 19:59:32] "GET /status HTTP/1.1" 200 -
+2026-04-21 20:02:18,915 - __main__ - INFO - Starting VectorDB Server...
+2026-04-21 20:02:18,916 - __main__ - INFO - Initializing database...
+2026-04-21 20:02:18,918 - __main__ - INFO - Database initialized successfully
+2026-04-21 20:02:18,947 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 20:02:18,948 - __main__ - INFO - Server running on http://localhost:8080
+2026-04-21 20:02:18,982 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.116.211.149:8080
+2026-04-21 20:02:18,982 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-21 20:04:07,561 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 20:04:07,566 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 20:04:07] "GET /status HTTP/1.1" 200 -
+2026-04-21 20:04:09,636 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 20:04:09,639 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 20:04:09] "GET /status HTTP/1.1" 200 -
+2026-04-21 20:04:11,711 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 20:04:11,715 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 20:04:11] "GET /status HTTP/1.1" 200 -
+2026-04-21 20:04:13,792 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 20:04:13,796 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 20:04:13] "GET /status HTTP/1.1" 200 -
+2026-04-21 20:04:15,882 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 20:04:15,885 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 20:04:15] "GET /status HTTP/1.1" 200 -
+2026-04-21 20:07:13,821 - __main__ - INFO - Starting VectorDB Server...
+2026-04-21 20:07:13,822 - __main__ - INFO - Initializing database...
+2026-04-21 20:07:13,823 - __main__ - INFO - Database initialized successfully
+2026-04-21 20:07:13,846 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 20:07:13,847 - __main__ - INFO - Server running on http://localhost:8080
+2026-04-21 20:07:13,882 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.116.211.149:8080
+2026-04-21 20:07:13,882 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-21 20:07:35,078 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 20:07:35,082 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 20:07:35] "GET /status HTTP/1.1" 200 -
+2026-04-21 20:07:37,149 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 20:07:37,153 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 20:07:37] "GET /status HTTP/1.1" 200 -
+2026-04-21 20:07:39,249 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 20:07:39,253 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 20:07:39] "GET /status HTTP/1.1" 200 -
+2026-04-21 20:08:34,361 - __main__ - INFO - Starting VectorDB Server...
+2026-04-21 20:08:34,362 - __main__ - INFO - Initializing database...
+2026-04-21 20:08:34,364 - __main__ - INFO - Database initialized successfully
+2026-04-21 20:08:34,364 - __main__ - DEBUG - Checking Ollama health (not using cache)
+2026-04-21 20:08:34,370 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-21 20:08:34,387 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-21 20:08:34,388 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 20:08:34,389 - __main__ - INFO - Server running on http://localhost:8080
+2026-04-21 20:08:34,414 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.116.211.149:8080
+2026-04-21 20:08:34,415 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-21 20:08:55,844 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 20:08:55,847 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 20:08:55] "GET /status HTTP/1.1" 200 -
+2026-04-21 20:08:58,389 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 20:08:58,393 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 20:08:58] "GET /status HTTP/1.1" 200 -
+2026-04-21 21:10:35,956 - __main__ - INFO - Starting VectorDB Server...
+2026-04-21 21:10:35,957 - __main__ - INFO - Initializing database...
+2026-04-21 21:10:35,959 - __main__ - INFO - Database initialized successfully
+2026-04-21 21:10:35,960 - __main__ - DEBUG - Checking Ollama health (not using cache)
+2026-04-21 21:10:35,964 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-21 21:10:35,984 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-21 21:10:35,985 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 21:10:35,986 - __main__ - INFO - Server running on http://localhost:8080
+2026-04-21 21:10:36,019 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.116.211.149:8080
+2026-04-21 21:10:36,019 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-21 21:11:11,645 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 21:11:11,649 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 21:11:11] "GET /status HTTP/1.1" 200 -
+2026-04-21 21:12:30,650 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 21:12:30,653 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 21:12:30] "GET /status HTTP/1.1" 200 -
+2026-04-21 21:13:24,891 - __main__ - INFO - Starting VectorDB Server...
+2026-04-21 21:13:24,892 - __main__ - INFO - Initializing database...
+2026-04-21 21:13:24,894 - __main__ - INFO - Database initialized successfully
+2026-04-21 21:13:24,894 - __main__ - DEBUG - Checking Ollama health (not using cache)
+2026-04-21 21:13:24,899 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-21 21:13:24,947 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-21 21:13:24,948 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 21:13:24,948 - __main__ - INFO - Server running on http://localhost:8080
+2026-04-21 21:13:24,983 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.116.211.149:8080
+2026-04-21 21:13:24,983 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-21 21:14:18,816 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 21:14:18,819 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 21:14:18] "GET /status HTTP/1.1" 200 -
+2026-04-21 21:14:20,896 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 21:14:20,898 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 21:14:20] "GET /status HTTP/1.1" 200 -
+2026-04-21 21:14:22,974 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 21:14:22,977 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 21:14:22] "GET /status HTTP/1.1" 200 -
+2026-04-21 21:14:25,025 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 21:14:25,027 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 21:14:25] "GET /status HTTP/1.1" 200 -
+2026-04-21 21:14:27,113 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 21:14:27,115 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 21:14:27] "GET /status HTTP/1.1" 200 -
+2026-04-21 21:16:26,547 - __main__ - INFO - Starting VectorDB Server...
+2026-04-21 21:16:26,548 - __main__ - INFO - Initializing database...
+2026-04-21 21:16:26,550 - __main__ - INFO - Database initialized successfully
+2026-04-21 21:16:26,553 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-21 21:16:26,582 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-21 21:16:26,583 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 21:16:26,584 - __main__ - INFO - Server running on http://localhost:8080
+2026-04-21 21:16:26,609 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.116.211.149:8080
+2026-04-21 21:16:26,610 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-21 21:17:06,232 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 21:17:06,237 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 21:17:06] "GET /status HTTP/1.1" 200 -
+2026-04-21 21:17:08,318 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 21:17:08,322 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 21:17:08] "GET /status HTTP/1.1" 200 -
+2026-04-21 21:20:01,313 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 21:20:01] "OPTIONS /doc/list HTTP/1.1" 200 -
+2026-04-21 21:20:01,339 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 21:20:01,343 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 21:20:01,345 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 21:20:01] "GET /models HTTP/1.1" 200 -
+2026-04-21 21:20:01,346 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 21:20:01] "GET /status HTTP/1.1" 200 -
+2026-04-21 21:20:01,620 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 21:20:01] "GET /doc/list HTTP/1.1" 200 -
+2026-04-21 21:20:19,827 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 21:20:19,830 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 21:20:19] "GET /models HTTP/1.1" 200 -
+2026-04-21 21:20:26,517 - __main__ - INFO - Ollama available. Models: 2
+2026-04-21 21:20:26,522 - werkzeug - INFO - 127.0.0.1 - - [21/Apr/2026 21:20:26] "GET /status HTTP/1.1" 200 -
+2026-04-22 10:00:59,395 - __main__ - INFO - Starting VectorDB Server...
+2026-04-22 10:00:59,397 - __main__ - INFO - Initializing database...
+2026-04-22 10:00:59,420 - __main__ - INFO - Database initialized successfully
+2026-04-22 10:00:59,430 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 10:00:59,519 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-22 10:00:59,520 - __main__ - INFO - Ollama available. Models: 2
+2026-04-22 10:00:59,520 - __main__ - INFO - Server running on http://localhost:8080
+2026-04-22 10:00:59,577 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.116.211.149:8080
+2026-04-22 10:00:59,577 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-22 10:02:08,622 - __main__ - INFO - Starting VectorDB Server...
+2026-04-22 10:02:08,622 - __main__ - INFO - Initializing database...
+2026-04-22 10:02:08,625 - __main__ - INFO - Database initialized successfully
+2026-04-22 10:02:08,630 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 10:02:08,642 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-22 10:02:08,643 - __main__ - INFO - Ollama available. Models: 2
+2026-04-22 10:02:08,643 - __main__ - INFO - Server running on http://localhost:8080
+2026-04-22 10:02:08,666 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.116.211.149:8080
+2026-04-22 10:02:08,666 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-22 10:03:46,922 - __main__ - INFO - Starting VectorDB Server...
+2026-04-22 10:03:46,923 - __main__ - INFO - Initializing database...
+2026-04-22 10:03:46,926 - __main__ - INFO - Database initialized successfully
+2026-04-22 10:03:46,932 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 10:03:46,948 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-22 10:03:46,949 - __main__ - INFO - Ollama available. Models: 2
+2026-04-22 10:03:46,949 - __main__ - INFO - Server running on http://localhost:8080
+2026-04-22 10:03:46,972 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.116.211.149:8080
+2026-04-22 10:03:46,972 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-22 10:08:58,707 - __main__ - INFO - Starting VectorDB Server...
+2026-04-22 10:08:58,708 - __main__ - INFO - Initializing database...
+2026-04-22 10:08:58,710 - __main__ - INFO - Database initialized successfully
+2026-04-22 10:08:58,714 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 10:08:58,728 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-22 10:08:58,728 - __main__ - INFO - Ollama available. Models: 2
+2026-04-22 10:08:58,729 - __main__ - INFO - Server running on http://localhost:8080
+2026-04-22 10:08:58,754 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.116.211.149:8080
+2026-04-22 10:08:58,754 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-22 10:09:22,593 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 10:09:22] "GET /status HTTP/1.1" 200 -
+2026-04-22 10:09:47,136 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 10:09:47,147 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-22 10:09:47,148 - __main__ - INFO - Ollama available. Models: 2
+2026-04-22 10:09:47,149 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 10:09:47] "GET /models HTTP/1.1" 200 -
+2026-04-22 10:11:13,063 - __main__ - INFO - User created: testuser123
+2026-04-22 10:11:13,065 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 10:11:13] "[35m[1mPOST /auth/register HTTP/1.1[0m" 201 -
+2026-04-22 10:11:39,712 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 10:11:39] "[35m[1mPOST /doc/insert HTTP/1.1[0m" 201 -
+2026-04-22 10:11:39,729 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 10:11:40,361 - urllib3.connectionpool - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-04-22 10:11:40,373 - __main__ - INFO - Task completed: 3c109012-a2a5-433c-bb98-a1b5937709d9
+2026-04-22 10:12:00,588 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 10:12:00] "GET /doc/list HTTP/1.1" 200 -
+2026-04-22 13:57:05,751 - __main__ - INFO - Starting VectorDB Server...
+2026-04-22 13:57:05,752 - __main__ - INFO - Initializing database...
+2026-04-22 13:57:05,757 - __main__ - INFO - Database initialized successfully
+2026-04-22 13:57:05,761 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 13:57:05,825 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-22 13:57:05,826 - __main__ - INFO - Ollama available. Models: 2
+2026-04-22 13:57:05,827 - __main__ - INFO - Server running on http://localhost:8080
+2026-04-22 13:57:05,910 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.116.211.149:8080
+2026-04-22 13:57:05,911 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-22 16:24:31,136 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:24:31] "GET / HTTP/1.1" 200 -
+2026-04-22 16:27:12,656 - __main__ - INFO - Starting VectorDB Server...
+2026-04-22 16:27:12,679 - __main__ - INFO - Initializing database...
+2026-04-22 16:27:12,685 - __main__ - INFO - Database initialized successfully
+2026-04-22 16:27:12,686 - __main__ - DEBUG - Checking Ollama health (making HTTP request)
+2026-04-22 16:27:12,691 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 16:27:12,716 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-22 16:27:12,717 - __main__ - INFO - Ollama available. Models: 2
+2026-04-22 16:27:12,719 - __main__ - INFO - Server running on http://localhost:8080
+2026-04-22 16:27:12,748 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.116.211.149:8080
+2026-04-22 16:27:12,749 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-22 16:27:54,958 - __main__ - INFO - User created: testuser_437558764
+2026-04-22 16:27:54,962 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:27:54] "[35m[1mPOST /auth/register HTTP/1.1[0m" 201 -
+2026-04-22 16:27:55,134 - __main__ - DEBUG - GET /status - cache_age=42.4s, using cached health check
+2026-04-22 16:27:55,135 - __main__ - DEBUG - Cache too old (42.4s >= 30s), refreshing
+2026-04-22 16:27:55,136 - __main__ - DEBUG - Checking Ollama health (making HTTP request)
+2026-04-22 16:27:55,139 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 16:27:55,155 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-22 16:27:55,156 - __main__ - INFO - Ollama available. Models: 2
+2026-04-22 16:27:55,166 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:27:55] "GET /status HTTP/1.1" 200 -
+2026-04-22 16:27:55,290 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:27:55] "[35m[1mPOST /doc/insert HTTP/1.1[0m" 201 -
+2026-04-22 16:27:55,311 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 16:27:55,366 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:27:55] "GET /doc/list HTTP/1.1" 200 -
+2026-04-22 16:27:55,440 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:27:55] "GET /doc/view/3abf6f36-a712-48ed-805e-6676e2493cc6 HTTP/1.1" 200 -
+2026-04-22 16:27:55,499 - __main__ - DEBUG - Using cached Ollama health (age: 0.3s)
+2026-04-22 16:27:55,500 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:27:55] "GET /models HTTP/1.1" 200 -
+2026-04-22 16:27:56,293 - urllib3.connectionpool - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-04-22 16:27:56,309 - __main__ - INFO - Task completed: ab986f5f-b896-4eb0-88b3-ecbaa03a18dd
+2026-04-22 16:27:57,578 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 16:27:57,671 - urllib3.connectionpool - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-04-22 16:27:57,680 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:27:57] "POST /doc/search HTTP/1.1" 200 -
+2026-04-22 16:27:57,735 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:27:57] "GET /doc/export HTTP/1.1" 200 -
+2026-04-22 16:27:57,787 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 16:27:57,875 - urllib3.connectionpool - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-04-22 16:27:57,880 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 16:28:24,784 - urllib3.connectionpool - DEBUG - http://localhost:11434 "POST /api/generate HTTP/1.1" 200 None
+2026-04-22 16:28:24,787 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:28:24] "POST /doc/ask HTTP/1.1" 200 -
+2026-04-22 16:43:56,073 - __main__ - INFO - Starting VectorDB Server...
+2026-04-22 16:43:56,074 - __main__ - INFO - Initializing database...
+2026-04-22 16:43:56,077 - __main__ - INFO - Database initialized successfully
+2026-04-22 16:43:56,077 - __main__ - DEBUG - Checking Ollama health (making HTTP request)
+2026-04-22 16:43:56,082 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 16:43:56,133 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-22 16:43:56,134 - __main__ - INFO - Ollama available. Models: 2
+2026-04-22 16:43:56,136 - __main__ - INFO - Server running on http://localhost:8080
+2026-04-22 16:43:56,169 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.116.211.149:8080
+2026-04-22 16:43:56,169 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-22 16:44:14,675 - __main__ - INFO - User created: testuser_785251707
+2026-04-22 16:44:14,679 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:44:14] "[35m[1mPOST /auth/register HTTP/1.1[0m" 201 -
+2026-04-22 16:44:14,764 - __main__ - DEBUG - GET /status - cache_age=18.6s, using cached health check
+2026-04-22 16:44:14,764 - __main__ - DEBUG - Using cached Ollama health (age: 18.6s)
+2026-04-22 16:44:14,771 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:44:14] "GET /status HTTP/1.1" 200 -
+2026-04-22 16:44:14,931 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:44:14] "[35m[1mPOST /doc/insert HTTP/1.1[0m" 201 -
+2026-04-22 16:44:14,952 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 16:44:15,010 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:44:15] "GET /doc/list HTTP/1.1" 200 -
+2026-04-22 16:44:15,099 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:44:15] "GET /doc/view/2f0b36ae-a882-49df-a16e-1ee03ce6fc23 HTTP/1.1" 200 -
+2026-04-22 16:44:15,160 - __main__ - DEBUG - Using cached Ollama health (age: 19.0s)
+2026-04-22 16:44:15,161 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:44:15] "GET /models HTTP/1.1" 200 -
+2026-04-22 16:44:15,589 - urllib3.connectionpool - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-04-22 16:44:15,635 - __main__ - INFO - Task completed: 5924314e-6b3d-445e-a4ed-12f581755468
+2026-04-22 16:44:17,240 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 16:44:17,324 - urllib3.connectionpool - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-04-22 16:44:17,335 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:44:17] "POST /doc/search HTTP/1.1" 200 -
+2026-04-22 16:44:17,393 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:44:17] "GET /doc/export HTTP/1.1" 200 -
+2026-04-22 16:44:17,448 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 16:44:17,510 - urllib3.connectionpool - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-04-22 16:44:17,520 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 16:44:27,878 - urllib3.connectionpool - DEBUG - http://localhost:11434 "POST /api/generate HTTP/1.1" 200 1017
+2026-04-22 16:44:27,880 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:44:27] "POST /doc/ask HTTP/1.1" 200 -
+2026-04-22 16:44:28,039 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:44:28] "DELETE /doc/delete/2f0b36ae-a882-49df-a16e-1ee03ce6fc23 HTTP/1.1" 200 -
+2026-04-22 16:45:53,844 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:45:53] "GET / HTTP/1.1" 200 -
+2026-04-22 16:45:53,935 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:45:53] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-04-22 16:47:39,795 - __main__ - INFO - Starting VectorDB Server...
+2026-04-22 16:47:39,795 - __main__ - INFO - Initializing database...
+2026-04-22 16:47:39,832 - __main__ - INFO - Database initialized successfully
+2026-04-22 16:47:39,833 - __main__ - DEBUG - Checking Ollama health (making HTTP request)
+2026-04-22 16:47:39,841 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 16:47:39,860 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-22 16:47:39,861 - __main__ - INFO - Ollama available. Models: 2
+2026-04-22 16:47:39,862 - __main__ - INFO - Server running on http://localhost:8080
+2026-04-22 16:47:39,895 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.116.211.149:8080
+2026-04-22 16:47:39,895 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-22 16:47:57,435 - __main__ - INFO - User created: testuser_922193834
+2026-04-22 16:47:57,438 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:47:57] "[35m[1mPOST /auth/register HTTP/1.1[0m" 201 -
+2026-04-22 16:47:57,994 - __main__ - INFO - User authenticated: testuser_922193834
+2026-04-22 16:47:57,995 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:47:57] "POST /auth/login HTTP/1.1" 200 -
+2026-04-22 16:48:21,664 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:48:21] "GET / HTTP/1.1" 200 -
+2026-04-22 16:48:22,166 - __main__ - DEBUG - GET /status - cache_age=266.0s, using cached health check
+2026-04-22 16:48:22,166 - __main__ - DEBUG - Cache too old (266.0s >= 30s), refreshing
+2026-04-22 16:48:22,168 - __main__ - DEBUG - Checking Ollama health (making HTTP request)
+2026-04-22 16:48:22,170 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-22 16:48:22,193 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-22 16:48:22,194 - __main__ - INFO - Ollama available. Models: 2
+2026-04-22 16:48:22,200 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:48:22] "GET /status HTTP/1.1" 200 -
+2026-04-22 16:48:22,260 - __main__ - DEBUG - Using cached Ollama health (age: 0.1s)
+2026-04-22 16:48:22,261 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:48:22] "GET /models HTTP/1.1" 200 -
+2026-04-22 16:48:22,322 - werkzeug - INFO - 127.0.0.1 - - [22/Apr/2026 16:48:22] "GET /items HTTP/1.1" 200 -
+2026-04-23 22:44:21,266 - __main__ - INFO - Starting VectorDB Server...
+2026-04-23 22:44:21,268 - __main__ - INFO - Initializing database...
+2026-04-23 22:44:21,279 - __main__ - INFO - Database initialized successfully
+2026-04-23 22:44:21,281 - __main__ - DEBUG - Checking Ollama health (making HTTP request)
+2026-04-23 22:44:21,286 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-23 22:44:21,520 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-23 22:44:21,521 - __main__ - INFO - Ollama available. Models: 2
+2026-04-23 22:44:21,522 - __main__ - INFO - Server running on http://localhost:8080
+2026-04-23 22:44:21,559 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://10.116.211.149:8080
+2026-04-23 22:44:21,560 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-04-23 22:44:53,443 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:44:53] "OPTIONS /auth/register HTTP/1.1" 200 -
+2026-04-23 22:44:53,909 - __main__ - INFO - User created: raj
+2026-04-23 22:44:53,912 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:44:53] "[35m[1mPOST /auth/register HTTP/1.1[0m" 201 -
+2026-04-23 22:45:07,153 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:45:07] "OPTIONS /auth/login HTTP/1.1" 200 -
+2026-04-23 22:45:07,640 - __main__ - INFO - User authenticated: raj
+2026-04-23 22:45:07,642 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:45:07] "POST /auth/login HTTP/1.1" 200 -
+2026-04-23 22:47:10,786 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:47:10] "OPTIONS /doc/list HTTP/1.1" 200 -
+2026-04-23 22:47:10,787 - __main__ - DEBUG - GET /status - cache_age=169.3s, using cached health check
+2026-04-23 22:47:10,788 - __main__ - DEBUG - Cache too old (169.3s >= 30s), refreshing
+2026-04-23 22:47:10,790 - __main__ - DEBUG - Cache too old (169.3s >= 30s), refreshing
+2026-04-23 22:47:10,791 - __main__ - DEBUG - Checking Ollama health (making HTTP request)
+2026-04-23 22:47:10,793 - __main__ - DEBUG - Checking Ollama health (making HTTP request)
+2026-04-23 22:47:10,799 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-23 22:47:10,801 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-23 22:47:10,842 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-23 22:47:10,843 - __main__ - INFO - Ollama available. Models: 2
+2026-04-23 22:47:10,844 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-23 22:47:10,846 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:47:10] "GET /models HTTP/1.1" 200 -
+2026-04-23 22:47:10,846 - __main__ - INFO - Ollama available. Models: 2
+2026-04-23 22:47:10,853 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:47:10] "GET /status HTTP/1.1" 200 -
+2026-04-23 22:47:11,086 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:47:11] "GET /doc/list HTTP/1.1" 200 -
+2026-04-23 22:47:16,727 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:47:16] "OPTIONS /doc/list HTTP/1.1" 200 -
+2026-04-23 22:47:17,035 - __main__ - DEBUG - GET /status - cache_age=6.2s, using cached health check
+2026-04-23 22:47:17,036 - __main__ - DEBUG - Using cached Ollama health (age: 6.2s)
+2026-04-23 22:47:17,037 - __main__ - DEBUG - Using cached Ollama health (age: 6.2s)
+2026-04-23 22:47:17,041 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:47:17] "GET /models HTTP/1.1" 200 -
+2026-04-23 22:47:17,047 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:47:17] "GET /doc/list HTTP/1.1" 200 -
+2026-04-23 22:47:17,056 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:47:17] "GET /status HTTP/1.1" 200 -
+2026-04-23 22:47:25,444 - __main__ - DEBUG - Using cached Ollama health (age: 14.6s)
+2026-04-23 22:47:25,446 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:47:25] "GET /models HTTP/1.1" 200 -
+2026-04-23 22:47:27,164 - __main__ - DEBUG - GET /status - cache_age=16.3s, using cached health check
+2026-04-23 22:47:27,165 - __main__ - DEBUG - Using cached Ollama health (age: 16.3s)
+2026-04-23 22:47:27,168 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:47:27] "GET /status HTTP/1.1" 200 -
+2026-04-23 22:47:41,465 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:47:41] "OPTIONS /auth/login HTTP/1.1" 200 -
+2026-04-23 22:47:41,846 - __main__ - INFO - User authenticated: raj
+2026-04-23 22:47:41,848 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:47:41] "POST /auth/login HTTP/1.1" 200 -
+2026-04-23 22:47:41,857 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:47:41] "OPTIONS /doc/list HTTP/1.1" 200 -
+2026-04-23 22:47:42,163 - __main__ - DEBUG - GET /status - cache_age=31.3s, using cached health check
+2026-04-23 22:47:42,165 - __main__ - DEBUG - Cache too old (31.3s >= 30s), refreshing
+2026-04-23 22:47:42,167 - __main__ - DEBUG - Checking Ollama health (making HTTP request)
+2026-04-23 22:47:42,168 - __main__ - DEBUG - Cache too old (31.3s >= 30s), refreshing
+2026-04-23 22:47:42,170 - __main__ - DEBUG - Checking Ollama health (making HTTP request)
+2026-04-23 22:47:42,171 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-23 22:47:42,174 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-23 22:47:42,187 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:47:42] "GET /doc/list HTTP/1.1" 200 -
+2026-04-23 22:47:42,214 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-23 22:47:42,214 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-23 22:47:42,215 - __main__ - INFO - Ollama available. Models: 2
+2026-04-23 22:47:42,216 - __main__ - INFO - Ollama available. Models: 2
+2026-04-23 22:47:42,219 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:47:42] "GET /models HTTP/1.1" 200 -
+2026-04-23 22:47:42,220 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:47:42] "GET /status HTTP/1.1" 200 -
+2026-04-23 22:48:39,527 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:48:39] "OPTIONS /doc/insert HTTP/1.1" 200 -
+2026-04-23 22:48:39,840 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:48:39] "[35m[1mPOST /doc/insert HTTP/1.1[0m" 201 -
+2026-04-23 22:48:39,871 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-23 22:48:40,053 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:48:40] "OPTIONS /doc/list HTTP/1.1" 200 -
+2026-04-23 22:48:40,366 - __main__ - DEBUG - GET /status - cache_age=58.1s, using cached health check
+2026-04-23 22:48:40,370 - __main__ - DEBUG - Cache too old (58.2s >= 30s), refreshing
+2026-04-23 22:48:40,370 - __main__ - DEBUG - Cache too old (58.2s >= 30s), refreshing
+2026-04-23 22:48:40,372 - __main__ - DEBUG - Checking Ollama health (making HTTP request)
+2026-04-23 22:48:40,372 - __main__ - DEBUG - Checking Ollama health (making HTTP request)
+2026-04-23 22:48:40,375 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-23 22:48:40,377 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-23 22:48:40,379 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:48:40] "GET /doc/list HTTP/1.1" 200 -
+2026-04-23 22:48:40,389 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-23 22:48:40,389 - __main__ - INFO - Ollama available. Models: 2
+2026-04-23 22:48:40,394 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:48:40] "GET /status HTTP/1.1" 200 -
+2026-04-23 22:48:40,399 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-23 22:48:40,400 - __main__ - INFO - Ollama available. Models: 2
+2026-04-23 22:48:40,402 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:48:40] "GET /models HTTP/1.1" 200 -
+2026-04-23 22:48:40,694 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:48:40] "GET /doc/list HTTP/1.1" 200 -
+2026-04-23 22:48:40,700 - __main__ - DEBUG - GET /status - cache_age=0.3s, using cached health check
+2026-04-23 22:48:40,701 - __main__ - DEBUG - Using cached Ollama health (age: 0.3s)
+2026-04-23 22:48:40,706 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:48:40] "GET /status HTTP/1.1" 200 -
+2026-04-23 22:48:40,711 - __main__ - DEBUG - Using cached Ollama health (age: 0.3s)
+2026-04-23 22:48:40,713 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:48:40] "GET /models HTTP/1.1" 200 -
+2026-04-23 22:48:42,728 - urllib3.connectionpool - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-04-23 22:48:42,755 - __main__ - INFO - Task completed: 34dc9946-03fd-4424-a9eb-51faa09c0408
+2026-04-23 22:48:49,759 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:48:49] "OPTIONS /doc/ask HTTP/1.1" 200 -
+2026-04-23 22:48:50,028 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-23 22:48:50,119 - urllib3.connectionpool - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-04-23 22:48:50,131 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-23 22:49:09,916 - urllib3.connectionpool - DEBUG - http://localhost:11434 "POST /api/generate HTTP/1.1" 200 1562
+2026-04-23 22:49:09,918 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:49:09] "POST /doc/ask HTTP/1.1" 200 -
+2026-04-23 22:50:35,905 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:50:35] "OPTIONS /doc/ask HTTP/1.1" 200 -
+2026-04-23 22:50:36,172 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-23 22:50:36,290 - urllib3.connectionpool - DEBUG - http://localhost:11434 "POST /api/embeddings HTTP/1.1" 200 None
+2026-04-23 22:50:36,298 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-23 22:50:43,352 - urllib3.connectionpool - DEBUG - http://localhost:11434 "POST /api/generate HTTP/1.1" 200 1250
+2026-04-23 22:50:43,356 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:50:43] "POST /doc/ask HTTP/1.1" 200 -
+2026-04-23 22:51:06,379 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:51:06] "OPTIONS /doc/delete/8601e618-ac4c-42a6-a8f0-92207213991e HTTP/1.1" 200 -
+2026-04-23 22:51:06,754 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:51:06] "DELETE /doc/delete/8601e618-ac4c-42a6-a8f0-92207213991e HTTP/1.1" 200 -
+2026-04-23 22:51:06,956 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:51:06] "OPTIONS /doc/list HTTP/1.1" 200 -
+2026-04-23 22:51:07,088 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:51:07] "GET /doc/list HTTP/1.1" 200 -
+2026-04-23 22:51:16,368 - __main__ - DEBUG - Cache too old (156.0s >= 30s), refreshing
+2026-04-23 22:51:16,369 - __main__ - DEBUG - Checking Ollama health (making HTTP request)
+2026-04-23 22:51:16,375 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): localhost:11434
+2026-04-23 22:51:16,413 - urllib3.connectionpool - DEBUG - http://localhost:11434 "GET /api/tags HTTP/1.1" 200 704
+2026-04-23 22:51:16,414 - __main__ - INFO - Ollama available. Models: 2
+2026-04-23 22:51:16,416 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:51:16] "GET /models HTTP/1.1" 200 -
+2026-04-23 22:51:25,487 - __main__ - DEBUG - Using cached Ollama health (age: 9.1s)
+2026-04-23 22:51:25,488 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:51:25] "GET /models HTTP/1.1" 200 -
+2026-04-23 22:51:32,447 - __main__ - DEBUG - GET /status - cache_age=16.0s, using cached health check
+2026-04-23 22:51:32,447 - __main__ - DEBUG - Using cached Ollama health (age: 16.0s)
+2026-04-23 22:51:32,452 - werkzeug - INFO - 127.0.0.1 - - [23/Apr/2026 22:51:32] "GET /status HTTP/1.1" 200 -
