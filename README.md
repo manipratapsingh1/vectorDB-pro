@@ -264,19 +264,6 @@ curl -X POST http://localhost:8080/doc/ask `
   -H "Content-Type: application/json" `
   -d '{"question":"What is dynamic programming?","k":3}'
 ```
-
----
-
-## Project Structure
-
-```
-VectorDB/
-├── main.cpp        ← C++ backend (HNSW, KD-Tree, BruteForce, REST API, RAG)
-├── httplib.h       ← Single-header HTTP server library (cpp-httplib)
-├── index.html      ← Frontend (PCA scatter plot, chat UI, benchmark)
-└── README.md       ← This file
-```
-
 ### Architecture (main.cpp)
 
 ```
@@ -341,6 +328,4 @@ Recompile and restart.
 
 ---
 
-## License
 
-MIT — use this however you want.
